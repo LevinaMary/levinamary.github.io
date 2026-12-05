@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Project & Game Dashboard</title>
+    <title>Levina Mary Darbin — M.Sc. International Economics & Business</title>
     
     <!-- Modern Professional Sans-Serif Font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -40,7 +40,7 @@
             box-sizing: border-box;
         }
 
-        .game-container {
+        .cv-container {
             width: 100%;
             max-width: 960px;
             background-color: var(--bg-card);
@@ -51,24 +51,56 @@
             box-sizing: border-box;
         }
 
-        .game-header {
+        .cv-header {
             text-align: left;
             border-bottom: 1px solid var(--border-light);
             padding-bottom: 24px;
-            margin-bottom: 32px;
+            margin-bottom: 28px;
             display: flex;
             justify-content: space-between;
-            align-items: center;
+            align-items: flex-start;
             flex-wrap: wrap;
             gap: 16px;
         }
 
-        .game-header h1 {
-            font-size: 24px;
+        .header-identity h1 {
+            font-size: 26px;
             font-weight: 700;
-            margin: 0;
+            margin: 0 0 4px 0;
             color: var(--text-main);
             letter-spacing: -0.02em;
+        }
+
+        .header-subtitle {
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--text-muted);
+            margin: 0 0 12px 0;
+        }
+
+        .contact-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+
+        .contact-bar a {
+            color: var(--primary-accent);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .contact-bar a:hover {
+            text-decoration: underline;
+        }
+
+        .header-actions {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            gap: 10px;
         }
 
         .status-hud {
@@ -83,6 +115,34 @@
             line-height: 1.4;
         }
 
+        .print-btn {
+            background-color: var(--bg-subtle);
+            color: var(--text-main);
+            border: 1px solid var(--border-light);
+            border-radius: 8px;
+            padding: 6px 12px;
+            font-family: inherit;
+            font-size: 12px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+
+        .print-btn:hover {
+            border-color: var(--border-focus);
+            background-color: #e2e8f0;
+        }
+
+        .objective-banner {
+            background-color: var(--bg-subtle);
+            border-left: 3px solid var(--primary-accent);
+            padding: 14px 18px;
+            border-radius: 0 8px 8px 0;
+            margin-bottom: 28px;
+            color: var(--text-main);
+            font-size: 14px;
+        }
+
         .menu-layout {
             display: flex;
             flex-direction: row;
@@ -90,7 +150,7 @@
         }
 
         .tabs-sidebar {
-            width: 30%;
+            width: 28%;
             display: flex;
             flex-direction: column;
             gap: 6px;
@@ -122,13 +182,47 @@
             border-color: #dbeafe;
         }
 
+        .languages-box {
+            margin-top: 20px;
+            padding: 16px;
+            background-color: var(--bg-page);
+            border: 1px solid var(--border-light);
+            border-radius: 8px;
+        }
+
+        .languages-box h3 {
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--text-muted);
+            margin: 0 0 12px 0;
+        }
+
+        .lang-item {
+            display: flex;
+            justify-content: space-between;
+            font-size: 13px;
+            margin-bottom: 8px;
+            color: var(--text-main);
+        }
+
+        .lang-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .lang-level {
+            color: var(--primary-accent);
+            font-weight: 500;
+            font-size: 12px;
+        }
+
         .display-panel {
-            width: 70%;
+            width: 72%;
             background-color: var(--bg-card);
             border: 1px solid var(--border-light);
             border-radius: 8px;
             padding: 28px;
-            min-height: 400px;
+            min-height: 420px;
             box-sizing: border-box;
         }
 
@@ -157,6 +251,357 @@
             letter-spacing: -0.01em;
         }
 
+        .entry-card {
+            margin-bottom: 22px;
+            padding-bottom: 18px;
+            border-bottom: 1px solid var(--bg-subtle);
+        }
+
+        .entry-card:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+
+        .entry-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 4px;
+        }
+
+        .entry-title {
+            font-size: 15px;
+            font-weight: 600;
+            color: var(--text-main);
+        }
+
+        .entry-date {
+            font-size: 12px;
+            font-weight: 500;
+            color: var(--primary-accent);
+            background-color: var(--primary-tint);
+            padding: 2px 10px;
+            border-radius: 9999px;
+        }
+
+        .entry-org {
+            font-size: 13px;
+            font-weight: 500;
+            color: var(--text-muted);
+            margin-bottom: 8px;
+        }
+
         p {
             color: var(--text-muted);
-            font-size: 14
+            font-size: 14px;
+            line-height: 1.65;
+            margin-top: 0;
+            margin-bottom: 12px;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        li {
+            font-size: 14px;
+            margin-bottom: 8px;
+            position: relative;
+            padding-left: 18px;
+            color: var(--text-muted);
+            line-height: 1.6;
+        }
+
+        li::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 9px;
+            width: 6px;
+            height: 6px;
+            background-color: var(--primary-accent);
+            border-radius: 50%;
+        }
+
+        .tag-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 20px;
+        }
+
+        .skill-tag {
+            background-color: var(--bg-subtle);
+            color: var(--text-main);
+            border: 1px solid var(--border-light);
+            padding: 5px 12px;
+            border-radius: 6px;
+            font-size: 13px;
+            font-weight: 500;
+        }
+
+        .skill-tag.highlight {
+            background-color: var(--primary-tint);
+            color: var(--primary-accent);
+            border-color: #dbeafe;
+        }
+
+        @media (max-width: 760px) {
+            .menu-layout {
+                flex-direction: column;
+            }
+            .tabs-sidebar,
+            .display-panel {
+                width: 100%;
+            }
+            .header-actions {
+                align-items: flex-start;
+            }
+        }
+
+        @media print {
+            body {
+                background: #ffffff;
+                padding: 0;
+            }
+            .cv-container {
+                box-shadow: none;
+                border: none;
+                padding: 0;
+            }
+            .tabs-sidebar, .print-btn {
+                display: none;
+            }
+            .display-panel {
+                width: 100%;
+                border: none;
+                padding: 0;
+            }
+            .tab-content {
+                display: block !important;
+                margin-bottom: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="cv-container">
+        <header class="cv-header">
+            <div class="header-identity">
+                <h1>Levina Mary Darbin</h1>
+                <p class="header-subtitle">M.Sc. Student — International Economics and Business</p>
+                <div class="contact-bar">
+                    <span>Passau, Bavaria, Germany</span>
+                    <span>•</span>
+                    <a href="mailto:darbin02@ads.uni-passau.de">darbin02@ads.uni-passau.de</a>
+                    <span>•</span>
+                    <a href="tel:+4915255833704">+49 1525 5833704</a>
+                </div>
+            </div>
+            <div class="header-actions">
+                <span class="status-hud">Universität Passau • Cohort 2025</span>
+                <button class="print-btn" onclick="window.print()">Print / Save PDF</button>
+            </div>
+        </header>
+
+        <div class="objective-banner">
+            Master's student in International Economics and Business with strong analytical, organizational, and communication skills. Experienced in research, data analysis, and project coordination, with the ability to transform insights into actionable recommendations.
+        </div>
+
+        <div class="menu-layout">
+            <!-- Left Navigation Sidebar -->
+            <aside class="tabs-sidebar">
+                <button class="tab-btn active" onclick="openTab(event, 'education')">Education & Honors</button>
+                <button class="tab-btn" onclick="openTab(event, 'skills')">Skills & Certifications</button>
+                <button class="tab-btn" onclick="openTab(event, 'leadership')">Leadership & Roles</button>
+                <button class="tab-btn" onclick="openTab(event, 'community')">Community Service</button>
+
+                <div class="languages-box">
+                    <h3>Languages</h3>
+                    <div class="lang-item">
+                        <span>English</span>
+                        <span class="lang-level">C2 Proficient</span>
+                    </div>
+                    <div class="lang-item">
+                        <span>German</span>
+                        <span class="lang-level">B1 Independent</span>
+                    </div>
+                    <div class="lang-item">
+                        <span>Tamil</span>
+                        <span class="lang-level">Native</span>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Right Content Panel -->
+            <main class="display-panel">
+                <!-- Tab 1: Education & Honors -->
+                <div id="education" class="tab-content active">
+                    <h2>Education</h2>
+                    <div class="entry-card">
+                        <div class="entry-header">
+                            <span class="entry-title">M.Sc. International Economics and Business</span>
+                            <span class="entry-date">2025 – Current</span>
+                        </div>
+                        <div class="entry-org">Universität Passau • Passau, Germany</div>
+                        <p>Graduate coursework focusing on empirical economics, econometrics, quantitative methods, and international business strategy.</p>
+                    </div>
+
+                    <div class="entry-card">
+                        <div class="entry-header">
+                            <span class="entry-title">B.A. Psychology, Sociology, Economics</span>
+                            <span class="entry-date">2021 – 2024</span>
+                        </div>
+                        <div class="entry-org">CHRIST (Deemed to be) University • Bangalore, India</div>
+                        <p><strong>Final Grade:</strong> 8.97 / 10.0 — Interdisciplinary foundation combining behavioral science, social research, and economic analysis.</p>
+                    </div>
+
+                    <h2 style="margin-top: 28px;">Honors & Awards</h2>
+                    <div class="entry-card">
+                        <div class="entry-header">
+                            <span class="entry-title">Nudge Impact Award</span>
+                            <span class="entry-date">April 2026</span>
+                        </div>
+                        <p>Awarded for a behavioural-science project applying nudging principles to improve decision-making and public outcomes, evaluated through empirical analysis.</p>
+                    </div>
+
+                    <div class="entry-card">
+                        <div class="entry-header">
+                            <span class="entry-title">Meritorious Scholarship</span>
+                            <span class="entry-date">May 2023 – 2024</span>
+                        </div>
+                        <p>Awarded a 2-year merit scholarship recognizing sustained academic performance and regular attendance.</p>
+                    </div>
+                </div>
+
+                <!-- Tab 2: Skills & Certifications -->
+                <div id="skills" class="tab-content">
+                    <h2>Technical & Analytical Skills</h2>
+                    <p><strong>Programming & Statistical Software</strong></p>
+                    <div class="tag-group">
+                        <span class="skill-tag highlight">R</span>
+                        <span class="skill-tag highlight">STATA</span>
+                        <span class="skill-tag highlight">Python</span>
+                    </div>
+
+                    <p><strong>Platforms & BI Tools</strong></p>
+                    <div class="tag-group">
+                        <span class="skill-tag">Power BI</span>
+                        <span class="skill-tag">Microsoft Office</span>
+                        <span class="skill-tag">Google Workspace</span>
+                        <span class="skill-tag">Canva</span>
+                    </div>
+
+                    <p><strong>Core Competencies</strong></p>
+                    <div class="tag-group">
+                        <span class="skill-tag">Econometrics</span>
+                        <span class="skill-tag">Statistics</span>
+                        <span class="skill-tag">Data Cleaning & Analysis</span>
+                        <span class="skill-tag">Dashboard Creation</span>
+                        <span class="skill-tag">Market Research</span>
+                        <span class="skill-tag">Documentation</span>
+                        <span class="skill-tag">Communication</span>
+                        <span class="skill-tag">Time Management</span>
+                    </div>
+
+                    <h2 style="margin-top: 28px;">Certifications</h2>
+                    <p><strong>Programming</strong></p>
+                    <ul>
+                        <li>Regression in R (2026)</li>
+                        <li>Basics of STATA (2026)</li>
+                        <li>Python for Data Science, AI & Development (2025)</li>
+                        <li>Data Analytics Using R Programming (2023)</li>
+                    </ul>
+
+                    <p style="margin-top: 16px;"><strong>Applications & Analytics</strong></p>
+                    <ul>
+                        <li>Computational Social Science Methods (2025)</li>
+                        <li>Google AI Essentials (2025)</li>
+                        <li>Data Visualization and Dashboards with Excel and Cognos (2025)</li>
+                        <li>Model Thinking (2025)</li>
+                        <li>Market Research and Consumer Behaviour (2025)</li>
+                        <li>Excel Basics for Data Analysis (2024)</li>
+                        <li>Data Analysis and Visualization with Power BI (2024)</li>
+                    </ul>
+                </div>
+
+                <!-- Tab 3: Positions of Responsibility -->
+                <div id="leadership" class="tab-content">
+                    <h2>Positions of Responsibility</h2>
+                    <div class="entry-card">
+                        <div class="entry-header">
+                            <span class="entry-title">Deanery Head</span>
+                            <span class="entry-date">2022 – 2024</span>
+                        </div>
+                        <div class="entry-org">Association of Christian Christites</div>
+                        <ul>
+                            <li>Served as team leader for the School of Social Sciences under the Association of Christian Christites.</li>
+                            <li>Organized and conducted multiple student engagement events focused on minority welfare.</li>
+                        </ul>
+                    </div>
+
+                    <div class="entry-card">
+                        <div class="entry-header">
+                            <span class="entry-title">Promotions Head</span>
+                            <span class="entry-date">2023 – 2024</span>
+                        </div>
+                        <div class="entry-org">Potter and Clay Productions</div>
+                        <ul>
+                            <li>Led the promotions and outreach team for Potter and Clay Productions, a campus theatre group.</li>
+                            <li>Directed promotional design (posters), drafted external communications, and collaborated on video script development.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Tab 4: Community Service -->
+                <div id="community" class="tab-content">
+                    <h2>Community Service</h2>
+                    <div class="entry-card">
+                        <div class="entry-header">
+                            <span class="entry-title">Tactile Illustrator</span>
+                            <span class="entry-date">2023</span>
+                        </div>
+                        <div class="entry-org">Vision Empower • Bangalore, India</div>
+                        <ul>
+                            <li>Created tactile STEM diagrams to make science and mathematics accessible for visually challenged learners.</li>
+                            <li>Utilized Microsoft Azure services for accessible transcription and content editing.</li>
+                        </ul>
+                    </div>
+
+                    <div class="entry-card">
+                        <div class="entry-header">
+                            <span class="entry-title">English Tutor</span>
+                            <span class="entry-date">2018</span>
+                        </div>
+                        <div class="entry-org">St. Anne's Convent • Chinnathurai, India</div>
+                        <ul>
+                            <li>Taught spoken English to underprivileged children in a community learning setting.</li>
+                            <li>Implemented interactive teaching methods including real-time translation role-plays, English-instructed crafting, and personalized assessments.</li>
+                        </ul>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script>
+        function openTab(event, tabId) {
+            const contents = document.querySelectorAll('.tab-content');
+            contents.forEach(content => content.classList.remove('active'));
+
+            const buttons = document.querySelectorAll('.tab-btn');
+            buttons.forEach(btn => btn.classList.remove('active'));
+
+            document.getElementById(tabId).classList.add('active');
+            event.currentTarget.classList.add('active');
+        }
+    </script>
+
+</body>
+</html>
