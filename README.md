@@ -1,177 +1,42 @@
-<!-- Modern Professional Sans-Serif Font -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<div align="center">
 
-<style>
-    /* Clean Corporate / Executive Palette */
-    :root {
-        --bg-page: #f8fafc;
-        --bg-card: #ffffff;
-        --bg-subtle: #f1f5f9;
-        --border-light: #e2e8f0;
-        --border-focus: #cbd5e1;
-        --primary-accent: #2563eb;
-        --primary-hover: #1d4ed8;
-        --primary-tint: #eff6ff;
-        --text-main: #0f172a;
-        --text-muted: #475569;
-    }
+# Project / Game Title
+![Status](https://img.shields.io/badge/Status-Active-2563eb?style=for-the-badge)
+![Version](https://img.shields.io/badge/Version-1.0.0-eff6ff?style=for-the-badge&labelColor=2563eb)
 
-    body {
-        background-color: var(--bg-page);
-        color: var(--text-main);
-        font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-        font-size: 14px;
-        line-height: 1.6;
-        margin: 0;
-        padding: 48px 24px;
-        display: flex;
-        justify-content: center;
-        align-items: flex-start;
-        min-height: 100vh;
-        box-sizing: border-box;
-    }
+*A clean, executive overview of your project.*
 
-    .game-container {
-        width: 100%;
-        max-width: 960px;
-        background-color: var(--bg-card);
-        border: 1px solid var(--border-light);
-        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
-        padding: 36px;
-        border-radius: 12px;
-        box-sizing: border-box;
-    }
+</div>
 
-    .game-header {
-        text-align: left;
-        border-bottom: 1px solid var(--border-light);
-        padding-bottom: 24px;
-        margin-bottom: 32px;
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        flex-wrap: wrap;
-        gap: 16px;
-    }
+---
 
-    .game-header h1 {
-        font-size: 24px;
-        font-weight: 700;
-        margin: 0;
-        color: var(--text-main);
-        letter-spacing: -0.02em;
-    }
+### Navigation & Details
 
-    .status-hud {
-        font-size: 12px;
-        font-weight: 500;
-        background: var(--primary-tint);
-        display: inline-block;
-        padding: 6px 14px;
-        border: 1px solid #bfdbfe;
-        border-radius: 9999px;
-        color: var(--primary-accent);
-        line-height: 1.4;
-    }
+<details open>
+<summary><strong>Overview</strong></summary>
+<br>
 
-    .menu-layout {
-        display: flex;
-        flex-direction: row;
-        gap: 32px;
-    }
+- **Clean Architecture:** Built with modular components and structured workflows.
+- **Performance:** Optimized for fast load times and responsive feedback.
 
-    .tabs-sidebar {
-        width: 30%;
-        display: flex;
-        flex-direction: column;
-        gap: 6px;
-    }
+</details>
 
-    .tab-btn {
-        background-color: transparent;
-        color: var(--text-muted);
-        border: 1px solid transparent;
-        border-radius: 8px;
-        padding: 12px 16px;
-        font-family: inherit;
-        font-size: 14px;
-        font-weight: 500;
-        text-align: left;
-        cursor: pointer;
-        transition: all 0.15s ease;
-    }
+<details>
+<summary><strong>Features & Mechanics</strong></summary>
+<br>
 
-    .tab-btn:hover {
-        background-color: var(--bg-subtle);
-        color: var(--text-main);
-    }
+| Module | Description | Status |
+| :--- | :--- | :--- |
+| **Core Engine** | Handles primary state and logic | Ready |
+| **UI Panel** | Responsive layout and controls | Ready |
 
-    .tab-btn.active {
-        background-color: var(--primary-tint);
-        color: var(--primary-accent);
-        font-weight: 600;
-        border-color: #dbeafe;
-    }
+</details>
 
-    .display-panel {
-        width: 70%;
-        background-color: var(--bg-card);
-        border: 1px solid var(--border-light);
-        border-radius: 8px;
-        padding: 28px;
-        min-height: 400px;
-        box-sizing: border-box;
-    }
+<details>
+<summary><strong>Setup & Usage</strong></summary>
+<br>
 
-    .tab-content {
-        display: none;
-    }
+1. Clone the repository.
+2. Open `index.html` or run your build script.
 
-    .tab-content.active {
-        display: block;
-    }
-
-    h2 {
-        font-size: 18px;
-        font-weight: 600;
-        color: var(--text-main);
-        margin-top: 0;
-        margin-bottom: 20px;
-        border-bottom: 1px solid var(--border-light);
-        padding-bottom: 12px;
-        letter-spacing: -0.01em;
-    }
-
-    p {
-        color: var(--text-muted);
-        font-size: 14px;
-        line-height: 1.65;
-        margin-top: 0;
-        margin-bottom: 16px;
-    }
-
-    ul {
-        list-style: none;
-        padding: 0;
-        margin: 0;
-    }
-
-    li {
-        font-size: 14px;
-        margin-bottom: 12px;
-        position: relative;
-        padding-left: 20px;
-        color: var(--text-muted);
-        line-height: 1.6;
-    }
-
-    /* Replaced retro fruit/coin emojis with clean geometric bullets */
-    li::before {
-        content: "";
-        position: absolute;
-        left: 0;
-        top: 9px;
-        width: 6px;
-        height: 6px;
+</details>
